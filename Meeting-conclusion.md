@@ -9,3 +9,5 @@
 - Presentation
   - For foreign visitors: they choose game, we will recommend other game from different algorithms, they will choose which recommendation they like, its a vote for algorithm
   - For existing user: Recommend game for given id
+- Compute recommendations before
+- For presentation - name, picture, description, categories, tags
