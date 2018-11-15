@@ -7,3 +7,6 @@ alebo
 view-source:https://store.steampowered.com/app/57690/Tropico_4/
 
 class = details_block
+
+## get all games (probably)
+https://api.steampowered.com/ISteamApps/GetAppList/v0001/
